@@ -1,11 +1,20 @@
 <script setup>
-  import counter from './components/counter.vue';
+  import Counter from './components/Counter.vue';
 </script>
 
 <template>
   <main>
-    <counter />
+    <Counter />
   </main>
 </template>
 
-<style scoped></style>
+<style scoped>
+  main {
+      display: flex;
+      justify-content: center; 
+      align-items: center;    
+      min-height: 100vh;      
+      background-color: #f0f2f5;
+      font-family: Arial, sans-serif;
+    }
+</style>
